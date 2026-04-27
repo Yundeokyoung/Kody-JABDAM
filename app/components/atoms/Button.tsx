@@ -15,7 +15,7 @@ export const Button = ({ className = "", style, content, skin = "confirm", ...pr
 
   return (
     <button
-      className={`p-4 h-14 appearance-none rounded-lg border-none ${skinClass} not-italic leading-[100%] tracking-normal focus:outline-none [leading-trim:none] ${className}`}
+      className={`appearance-none rounded-lg border-none ${skinClass} not-italic leading-[100%] tracking-normal focus:outline-none [leading-trim:none] ${className}`}
       style={{
         fontFamily: '"Pretendard Variable", sans-serif',
         ...style,
