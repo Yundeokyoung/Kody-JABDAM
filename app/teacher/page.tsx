@@ -30,7 +30,7 @@ export default function Teacher() {
     useEffect(() => {
         const w = getWeekdays();
         setWeek(w);
-        setWeekKey(w.join("-")); // 🔥 주 구분 key
+        setWeekKey(w.join("-"));
     }, []);
 
     const periods = [
